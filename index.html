@@ -1,0 +1,70 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>SmartFindsDailyz — Daily Gadget Finds</title><meta name="description" content="Daily useful gadgets & home finds in India. Shop today's finds.">
+<link rel="icon" href="assets/logo.webp">
+<style>
+*{box-sizing:border-box}body{margin:0;font-family:system-ui,-apple-system,Segoe UI,Roboto,Arial;color:#101d38;background:#0a1730}
+.bg{position:fixed;inset:0;background:radial-gradient(600px 400px at 20% 0,#f4a90055,transparent),radial-gradient(700px 500px at 90% 20%,#ff6b3555,transparent),linear-gradient(160deg,#0a1730,#122a52);z-index:-1}
+.wrap{max-width:520px;margin:auto;padding:26px 16px 36px;text-align:center;animation:up .5s ease}
+@keyframes up{from{opacity:0;transform:translateY(14px)}}
+.logo{width:96px;height:96px;border-radius:50%;border:3px solid #f4a900;box-shadow:0 10px 30px #0008}
+h1{color:#fff;margin:12px 0 4px;font-size:30px;letter-spacing:-.5px}.bio{color:#cbd6ee;margin:0 0 16px}
+.badge{display:inline-block;background:#f4a900;color:#101d38;font-weight:800;font-size:12px;padding:5px 12px;border-radius:999px;margin-bottom:16px}
+.tabs{display:inline-flex;background:#ffffff22;backdrop-filter:blur(8px);border-radius:999px;padding:4px;margin-bottom:18px}
+.tabs button{border:0;background:transparent;color:#fff;padding:10px 30px;border-radius:999px;font-weight:800;cursor:pointer;transition:.2s}
+.tabs button.active{background:#fff;color:#101d38}
+.link{display:flex;align-items:center;gap:12px;background:#fffffff2;color:#101d38;text-decoration:none;font-weight:800;padding:16px 18px;border-radius:18px;margin:10px 0;box-shadow:0 8px 24px #0005;transition:.15s;text-align:left}
+.link:hover{transform:translateY(-2px)}.link span{font-size:20px}.link small{display:block;color:#667;font-weight:600}
+.grid{display:grid;grid-template-columns:1fr 1fr;gap:14px;text-align:left}
+.card{background:#fff;border-radius:20px;overflow:hidden;box-shadow:0 10px 28px #0006;transition:.15s}.card:hover{transform:translateY(-3px)}
+.card img{width:100%;aspect-ratio:2/3;object-fit:cover;display:block}
+.card div{padding:12px}.card h3{margin:0 0 4px;font-size:15px}.card p{margin:0 0 10px;color:#667;font-size:12px}
+.buy{display:block;text-align:center;background:linear-gradient(90deg,#f4a900,#ff7a1a);color:#101d38;font-weight:900;text-decoration:none;padding:11px;border-radius:12px}
+.hidden{display:none}footer{font-size:12px;color:#93a4c4;margin-top:24px}
+
+body.shopping .bg{background:linear-gradient(160deg,#071530,#102850)}
+.shopping .wrap{max-width:464px;padding:20px 14px}
+.shopping .logo{float:left;width:clamp(46px,15vw,68px);height:auto;margin:0 10px 14px 0}
+.shopping h1,.shopping .bio{text-align:left}
+.shopping h1{font-size:clamp(20px,6vw,27px);margin:4px 0}
+.shopping .bio{font-size:clamp(11px,3vw,14px);margin-bottom:12px}
+.shopping .badge,.shopping br{display:none}
+.shopping .tabs{clear:both;display:flex;margin:0 0 14px}
+.tabs button{flex:1;min-height:40px}
+.filters{display:flex;gap:7px}
+.filters button{flex:auto;border:1px solid #aabbd5;border-radius:28px;padding:0 6px;background:transparent;color:white;font:600 14px system-ui;cursor:pointer;min-height:40px}
+.filters [aria-pressed=true],.card .buy{background:#ffb612;color:#071530;border-color:#ffb612}
+.notice{font-size:13px;color:#dae5f9;margin:12px auto}
+.grid{grid-template-columns:repeat(2,minmax(0,1fr));gap:10px}
+.card{padding:6px;text-align:center;border-radius:16px;display:flex;flex-direction:column}
+.card img{aspect-ratio:1.45;object-position:50% 69%;border-radius:11px}
+.card:nth-child(2) img{object-position:50% 64%}
+.card div{padding:0 2px 2px;flex:1;display:flex;flex-direction:column}
+.card h3{margin:auto;padding:7px 0;font-size:clamp(14px,3.8vw,17px);line-height:1.15}
+.card .buy{padding:0;line-height:44px;font-size:14px;border-radius:22px}
+#shop .link{padding:12px;font-size:14px}
+#shop [hidden]{display:none}
+</style></head><body><div class="bg"></div><main class="wrap">
+<img class="logo" src="assets/logo.webp" alt="SmartFindsDailyz" width="96" height="96">
+<h1>SmartFindsDailyz</h1><p class="bio">Daily useful gadgets & home finds 🇮🇳</p>
+<div class="badge">🔎 New finds every day</div><br>
+<div class="tabs"><button id="tLinks" class="active" onclick="show('links')">Links</button><button id="tShop" onclick="show('shop')">Shop 🛒</button></div>
+<section id="links">
+<a class="link" href="https://youtube.com/@SmartFindsDailyz"><span>▶️</span><div>YouTube<small>Daily gadget Shorts</small></div></a>
+<a class="link" href="https://www.instagram.com/smartfindsdailyz"><span>📸</span><div>Instagram<small>Reels & today's find</small></div></a>
+<a class="link" href="https://in.pinterest.com/spikesiva0704"><span>📌</span><div>Pinterest<small>Ideas & product pins</small></div></a>
+<a class="link" href="https://smartfindsdailyz.blogspot.com"><span>📝</span><div>Blog Guides<small>Honest pros & cons</small></div></a>
+<a class="link" href="#" onclick="show('shop');return false"><span>🛒</span><div>All Product Links<small>Shop today's finds</small></div></a>
+</section>
+<section id="shop" class="hidden"><div class="filters" role="group" aria-label="Product category"><button aria-pressed="true">All</button><button aria-pressed="false">Kitchen</button><button aria-pressed="false">Home</button><button aria-pressed="false">Car</button><button aria-pressed="false">Fun</button></div><p class="notice">Paid links</p><div class="grid">
+<article class="card"><img loading="lazy" src="assets/chopper.webp" alt="Chopper"><div><h3>Vegetable Chopper</h3><a class="buy" href="https://link.amazon/B0je9PND2">Amazon ↗</a></div></article>
+<article class="card"><img loading="lazy" src="assets/light.webp" alt="Motion light"><div><h3>Motion Sensor Light</h3><a class="buy" href="https://link.amazon/A05epLiVF">Amazon ↗</a></div></article>
+<article class="card"><img loading="lazy" src="assets/scrubber.webp" alt="Scrubber"><div><h3>Spin Scrubber</h3><a class="buy" href="https://link.amazon/B07j27TIF">Amazon ↗</a></div></article>
+<article class="card"><img loading="lazy" src="assets/vacuum.webp" alt="Car vacuum"><div><h3>Car Vacuum</h3><a class="buy" href="https://link.amazon/B0gLQ7jKp">Amazon ↗</a></div></article>
+<article class="card"><img src="assets/magic-stick.webp" style="object-fit:contain;background:#080808" alt="Magic Folding Stick showing how the cane extends"><div><h3>Magic Folding Stick</h3><a class="buy" href="https://link.amazon/B0bRy80Sx">Amazon ↗</a></div></article></div></section>
+</main>
+<script>document.querySelectorAll('.filters button').forEach(btn=>btn.onclick=()=>{
+document.querySelectorAll('.filters button').forEach(b=>b.setAttribute('aria-pressed',String(btn===b)));
+document.querySelectorAll('#shop .card,#shop .link').forEach((el,i)=>el.hidden=btn.textContent!=='All'&&btn.textContent!==['Kitchen','Home','Home','Car','Fun'][i])
+});
+function show(x){document.body.classList.toggle('shopping',x==='shop');links.classList.toggle('hidden',x!='links');shop.classList.toggle('hidden',x!='shop');tLinks.classList.toggle('active',x=='links');tShop.classList.toggle('active',x=='shop');scrollTo({top:0,behavior:'smooth'})}</script>
+</body></html>
