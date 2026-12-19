@@ -20,6 +20,35 @@ h1{color:#fff;margin:12px 0 4px;font-size:30px;letter-spacing:-.5px}.bio{color:#
 .card div{padding:12px}.card h3{margin:0 0 4px;font-size:15px}.card p{margin:0 0 10px;color:#667;font-size:12px}
 .buy{display:block;text-align:center;background:linear-gradient(90deg,#f4a900,#ff7a1a);color:#101d38;font-weight:900;text-decoration:none;padding:11px;border-radius:12px}
 .hidden{display:none}footer{font-size:12px;color:#93a4c4;margin-top:24px}
+
+body.shopping .bg{background:linear-gradient(160deg,#071530,#102850)}
+.shopping .wrap{max-width:464px;padding:20px 14px}
+.shopping .logo{float:left;width:clamp(46px,15vw,68px);height:auto;margin:0 10px 14px 0}
+.shopping h1,.shopping .bio{text-align:left}
+.shopping h1{font-size:clamp(20px,6vw,27px);margin:4px 0}
+.shopping .bio{font-size:clamp(11px,3vw,14px);margin-bottom:12px}
+.shopping .badge,.shopping br{display:none}
+.shopping .tabs{clear:both;display:flex;margin:0 0 14px}
+.tabs button{flex:1;min-height:40px}
+.filters{display:flex;gap:7px}
+.filters button{flex:auto;border:1px solid #aabbd5;border-radius:28px;padding:0 6px;background:transparent;color:white;font:600 14px system-ui;cursor:pointer;min-height:40px}
+.filters [aria-pressed=true],.card .buy{background:#ffb612;color:#071530;border-color:#ffb612}
+.notice{font-size:13px;color:#dae5f9;margin:12px auto}
+.grid{grid-template-columns:repeat(2,minmax(0,1fr));gap:10px}
+.card{padding:6px;text-align:center;border-radius:16px;display:flex;flex-direction:column}
+.card img{aspect-ratio:1.45;object-position:50% 69%;border-radius:11px}
+.card:nth-child(2) img{object-position:50% 64%}
+.card div{padding:0 2px 2px;flex:1;display:flex;flex-direction:column}
+.card h3{margin:auto;padding:7px 0;font-size:clamp(14px,3.8vw,17px);line-height:1.15}
+.card .buy{padding:0;line-height:44px;font-size:14px;border-radius:22px}
+#shop .link{padding:12px;font-size:14px}
+#shop [hidden]{display:none}
+.filters{flex-wrap:wrap;gap:5px}.filters button{font-size:13px;padding:0 7px}
+@media(max-width:385px){.filters button{flex:1 0 30%}}
+.card .flip{background:#1759c4;color:white;margin-top:5px}
+.card .myntra{background:#b61654;color:white}
+.card .buy{font-size:clamp(12px,3.6vw,14px);line-height:1.25;min-height:42px;display:grid;place-items:center}
+.card img{object-position:center 66%}
 </style></head><body><div class="bg"></div><main class="wrap">
 <img class="logo" src="assets/logo.webp" alt="SmartFindsDailyz" width="96" height="96">
 <h1>SmartFindsDailyz</h1><p class="bio">Daily useful gadgets & home finds 🇮🇳</p>
@@ -32,12 +61,17 @@ h1{color:#fff;margin:12px 0 4px;font-size:30px;letter-spacing:-.5px}.bio{color:#
 <a class="link" href="https://smartfindsdailyz.blogspot.com"><span>📝</span><div>Blog Guides<small>Honest pros & cons</small></div></a>
 <a class="link" href="#" onclick="show('shop');return false"><span>🛒</span><div>All Product Links<small>Shop today's finds</small></div></a>
 </section>
-<section id="shop" class="hidden"><div class="grid">
-<article class="card"><img loading="lazy" src="assets/chopper.webp" alt="Chopper"><div><h3>14-in-1 Vegetable Chopper</h3><p>Dicer · slicer · grater</p><a class="buy" href="https://link.amazon/B0je9PND2">Buy on Amazon →</a></div></article>
-<article class="card"><img loading="lazy" src="assets/light.webp" alt="Motion light"><div><h3>Motion Sensor Light</h3><p>40cm · USB rechargeable</p><a class="buy" href="https://link.amazon/A05epLiVF">Buy on Amazon →</a></div></article>
-<article class="card"><img loading="lazy" src="assets/scrubber.webp" alt="Scrubber"><div><h3>Electric Spin Scrubber</h3><p>8 heads · bathroom & tiles</p><a class="buy" href="https://link.amazon/B07j27TIF" target="_blank" rel="nofollow sponsored">Buy on Amazon →</a><a class="buy" style="margin-top:8px;background:#2874f0;color:#fff" href="https://fktr.in/KJj5xdS" target="_blank" rel="nofollow sponsored">Buy on Flipkart →</a></div></article>
-<article class="card"><img loading="lazy" src="assets/vacuum.webp" alt="Car vacuum"><div><h3>Cordless Car Vacuum</h3><p>Handheld · seats & mats</p><a class="buy" href="https://link.amazon/B0gLQ7jKp" target="_blank" rel="nofollow sponsored">Buy on Amazon →</a><a class="buy" style="margin-top:8px;background:#2874f0;color:#fff" href="https://fktr.in/qeqD23i" target="_blank" rel="nofollow sponsored">Flipkart Alternative →</a></div></article>
-</div><a class="link" href="https://myntr.it/d6ak28o" target="_blank" rel="nofollow sponsored"><span>👟</span><div>Roadster Sneakers — ₹999 on Myntra<small>Fashion find · EORS sale</small></div></a><a class="link" href="https://link.amazon/B0bRy80Sx"><span>🪄</span><div>Magic Folding Stick<small>Appearing cane trick</small></div></a></section>
-<footer>Affiliate link — I earn from qualifying purchases.</footer></main>
-<script>function show(x){links.classList.toggle('hidden',x!='links');shop.classList.toggle('hidden',x!='shop');tLinks.classList.toggle('active',x=='links');tShop.classList.toggle('active',x=='shop');scrollTo({top:0,behavior:'smooth'})}</script>
+<section id="shop" class="hidden"><div class="filters" role="group" aria-label="Product category"><button aria-pressed="true">All</button><button aria-pressed="false">Kitchen</button><button aria-pressed="false">Home</button><button aria-pressed="false">Car</button><button aria-pressed="false">Fun</button><button aria-pressed="false">Fashion</button></div><p class="notice">Paid links</p><div class="grid">
+<article class="card"><img loading="lazy" src="assets/chopper.webp" alt="Chopper"><div><h3>Vegetable Chopper</h3><a target="_blank" rel="noopener nofollow sponsored" class="buy" href="https://link.amazon/B0je9PND2">Amazon ↗</a></div></article>
+<article class="card"><img loading="lazy" src="assets/light.webp" alt="Motion light"><div><h3>Motion Sensor Light</h3><a target="_blank" rel="noopener nofollow sponsored" class="buy" href="https://link.amazon/A05epLiVF">Amazon ↗</a></div></article>
+<article class="card"><img loading="lazy" src="assets/scrubber.webp" alt="Scrubber"><div><h3>Spin Scrubber</h3><a target="_blank" rel="noopener nofollow sponsored" class="buy" href="https://link.amazon/B07j27TIF">Amazon ↗</a><a target="_blank" rel="noopener nofollow sponsored" class="buy flip" href="https://fktr.in/KJj5xdS">Flipkart ↗</a></div></article>
+<article class="card"><img loading="lazy" src="assets/vacuum.webp" alt="Car vacuum"><div><h3>Car Vacuum</h3><a target="_blank" rel="noopener nofollow sponsored" class="buy" href="https://link.amazon/B0gLQ7jKp">Amazon ↗</a><a target="_blank" rel="noopener nofollow sponsored" class="buy flip" href="https://fktr.in/qeqD23i">Flipkart alternative ↗</a></div></article>
+<article class="card"><img src="assets/magic-stick.webp" style="object-fit:contain;background:#080808" alt="Magic Folding Stick showing how the cane extends"><div><h3>Magic Folding Stick</h3><a target="_blank" rel="noopener nofollow sponsored" class="buy" href="https://link.amazon/B0bRy80Sx">Amazon ↗</a></div></article>
+<article class="card"><img src="assets/sneaker.webp" alt="Sneaker illustration"><div><h3>Roadster Sneakers</h3><small style="color:#586479;margin-bottom:5px">Illustration</small><a target="_blank" rel="noopener nofollow sponsored" class="buy myntra" href="https://myntr.it/d6ak28o">Myntra ↗</a></div></article></div></section>
+</main>
+<script>document.querySelectorAll('.filters button').forEach(btn=>btn.onclick=()=>{
+document.querySelectorAll('.filters button').forEach(b=>b.setAttribute('aria-pressed',String(btn===b)));
+document.querySelectorAll('#shop .card,#shop .link').forEach((el,i)=>el.hidden=btn.textContent!=='All'&&btn.textContent!==['Kitchen','Home','Home','Car','Fun','Fashion'][i])
+});
+function show(x){document.body.classList.toggle('shopping',x==='shop');links.classList.toggle('hidden',x!='links');shop.classList.toggle('hidden',x!='shop');tLinks.classList.toggle('active',x=='links');tShop.classList.toggle('active',x=='shop');scrollTo({top:0,behavior:'smooth'})}</script>
 </body></html>
