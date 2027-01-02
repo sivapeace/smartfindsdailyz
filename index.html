@@ -1,89 +1,185 @@
 <!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
-<title>SmartFindsDailyz — Daily Gadget Finds</title><meta name="description" content="Daily useful gadgets & home finds in India. Shop today's finds.">
+<title>SmartFindsDailyz — Deals Under ₹2,000, Checked Daily</title>
+<meta name="description" content="Useful India gadget, kitchen, home, fashion and toy finds under ₹2,000, checked daily. Today's deals on Telegram.">
 <link rel="icon" href="assets/logo.webp">
 <style>
-*{box-sizing:border-box}body{margin:0;font-family:system-ui,-apple-system,Segoe UI,Roboto,Arial;color:#101d38;background:#0a1730}
-.bg{position:fixed;inset:0;background:radial-gradient(600px 400px at 20% 0,#f4a90055,transparent),radial-gradient(700px 500px at 90% 20%,#ff6b3555,transparent),linear-gradient(160deg,#0a1730,#122a52);z-index:-1}
-.wrap{max-width:520px;margin:auto;padding:26px 16px 36px;text-align:center;animation:up .5s ease}
-@keyframes up{from{opacity:0;transform:translateY(14px)}}
-.logo{width:96px;height:96px;border-radius:50%;border:3px solid #f4a900;box-shadow:0 10px 30px #0008}
-h1{color:#fff;margin:12px 0 4px;font-size:30px;letter-spacing:-.5px}.bio{color:#cbd6ee;margin:0 0 16px}
-.badge{display:inline-block;background:#f4a900;color:#101d38;font-weight:800;font-size:12px;padding:5px 12px;border-radius:999px;margin-bottom:16px}
-.tabs{display:inline-flex;background:#ffffff22;backdrop-filter:blur(8px);border-radius:999px;padding:4px;margin-bottom:18px}
-.tabs button{border:0;background:transparent;color:#fff;padding:10px 30px;border-radius:999px;font-weight:800;cursor:pointer;transition:.2s}
-.tabs button.active{background:#fff;color:#101d38}
-.link{display:flex;align-items:center;gap:12px;background:#fffffff2;color:#101d38;text-decoration:none;font-weight:800;padding:16px 18px;border-radius:18px;margin:10px 0;box-shadow:0 8px 24px #0005;transition:.15s;text-align:left}
-.link:hover{transform:translateY(-2px)}.link span{font-size:20px}.link small{display:block;color:#667;font-weight:600}
-.grid{display:grid;grid-template-columns:1fr 1fr;gap:14px;text-align:left}
-.card{background:#fff;border-radius:20px;overflow:hidden;box-shadow:0 10px 28px #0006;transition:.15s}.card:hover{transform:translateY(-3px)}
-.card img{width:100%;aspect-ratio:2/3;object-fit:cover;display:block}
-.card div{padding:12px}.card h3{margin:0 0 4px;font-size:15px}.card p{margin:0 0 10px;color:#667;font-size:12px}
-.buy{display:block;text-align:center;background:linear-gradient(90deg,#f4a900,#ff7a1a);color:#101d38;font-weight:900;text-decoration:none;padding:11px;border-radius:12px}
-.hidden{display:none}footer{font-size:12px;color:#93a4c4;margin-top:24px}
-
-body.shopping .bg{background:linear-gradient(160deg,#071530,#102850)}
-.shopping .wrap{max-width:464px;padding:20px 14px}
-.shopping .logo{float:left;width:clamp(46px,15vw,68px);height:auto;margin:0 10px 14px 0}
-.shopping h1,.shopping .bio{text-align:left}
-.shopping h1{font-size:clamp(20px,6vw,27px);margin:4px 0}
-.shopping .bio{font-size:clamp(11px,3vw,14px);margin-bottom:12px}
-.shopping .badge,.shopping br{display:none}
-.shopping .tabs{clear:both;display:flex;margin:0 0 14px}
-.tabs button{flex:1;min-height:40px}
-.filters{display:flex;gap:7px}
-.filters button{flex:auto;border:1px solid #aabbd5;border-radius:28px;padding:0 6px;background:transparent;color:white;font:600 14px system-ui;cursor:pointer;min-height:40px}
-.filters [aria-pressed=true],.card .buy{background:#ffb612;color:#071530;border-color:#ffb612}
-.notice{font-size:13px;color:#dae5f9;margin:12px auto}
-.grid{grid-template-columns:repeat(2,minmax(0,1fr));gap:10px}
-.card{padding:6px;text-align:center;border-radius:16px;display:flex;flex-direction:column}
-.card img{aspect-ratio:1.45;object-position:50% 69%;border-radius:11px}
-.card:nth-child(2) img{object-position:50% 64%}
-.card div{padding:0 2px 2px;flex:1;display:flex;flex-direction:column}
-.card h3{margin:auto;padding:7px 0;font-size:clamp(14px,3.8vw,17px);line-height:1.15}
-.card .buy{padding:0;line-height:44px;font-size:14px;border-radius:22px}
-#shop .link{padding:12px;font-size:14px}
-#shop [hidden]{display:none}
-.filters{flex-wrap:wrap;gap:5px}.filters button{font-size:13px;padding:0 7px}
-@media(max-width:385px){.filters button{flex:1 0 30%}}
-.card .flip{background:#1759c4;color:white;margin-top:5px}
-.card .myntra{background:#b61654;color:white}
-.card .buy{font-size:clamp(12px,3.6vw,14px);line-height:1.25;min-height:42px;display:grid;place-items:center}
-.card img{object-position:center 66%}
-</style></head><body><div class="bg"></div><main class="wrap">
-<img class="logo" src="assets/logo.webp" alt="SmartFindsDailyz" width="96" height="96">
-<h1>SmartFindsDailyz</h1><p class="bio">Daily useful gadgets & home finds 🇮🇳</p>
-<div class="badge">🔎 New finds every day</div><br>
-<div class="tabs"><button id="tLinks" class="active" onclick="show('links')">Links</button><button id="tShop" onclick="show('shop')">Shop 🛒</button></div>
-<section id="links">
-<a class="link" href="https://t.me/SmartFindsDailyz"><span>✈️</span><div>Telegram Deals<small>Daily offers & price drops</small></div></a>
-<a class="link" href="https://x.com/SmartFindDailyz"><span>𝕏</span><div>X (Twitter)<small>Daily loot deals</small></div></a>
-<a class="link" href="https://youtube.com/@SmartFindsDailyz"><span>▶️</span><div>YouTube<small>Daily gadget Shorts</small></div></a>
-<a class="link" href="https://www.instagram.com/smartfindsdailyz"><span>📸</span><div>Instagram<small>Reels & today's find</small></div></a>
-  <a class="link" href="https://www.facebook.com/Debeatsringtones"><span>f</span><div>Facebook<small>Daily Reels & deals</small></div></a>
-<a class="link" href="https://in.pinterest.com/spikesiva0704"><span>📌</span><div>Pinterest<small>Ideas & product pins</small></div></a>
-<a class="link" href="https://smartfindsdailyz.blogspot.com"><span>📝</span><div>Blog Guides<small>Honest pros & cons</small></div></a>
-<a class="link" href="#" onclick="show('shop');return false"><span>🛒</span><div>All Product Links<small>Shop today's finds</small></div></a>
+*{box-sizing:border-box}body{margin:0;font-family:system-ui,-apple-system,Segoe UI,Roboto,Arial,sans-serif;background:#0b0f0c;color:#f3ead8;
+background-image:linear-gradient(#ffffff08 1px,transparent 1px),linear-gradient(90deg,#ffffff08 1px,transparent 1px);background-size:44px 44px}
+a{color:inherit}.wrap{max-width:1180px;margin:auto;padding:0 18px 40px}
+header{display:flex;align-items:center;gap:10px;padding:14px 0;border-bottom:1px solid #ffffff1a}
+header img{width:38px;height:38px;border-radius:50%}header b{font-style:italic;text-transform:uppercase;letter-spacing:.02em}
+header nav{margin-left:auto;display:flex;gap:18px;font-size:12px;font-weight:800;text-transform:uppercase}
+header nav a{text-decoration:none;color:#b9b2a2}header nav a.on{color:#ff7a1a;border-bottom:2px solid #ff7a1a;padding-bottom:3px}
+h1{font-size:clamp(38px,7vw,76px);line-height:.95;font-style:italic;text-transform:uppercase;font-weight:900;margin:34px 0 18px;max-width:900px}
+h1 span{color:#ff7a1a}
+.search{display:flex;background:#f3ead8;border-radius:14px;padding:5px;max-width:820px}
+.search input{flex:1;border:0;background:transparent;padding:13px 14px;font-size:16px;color:#141414;outline:none;min-width:0}
+.search button{border:0;background:#ff7a1a;color:#141414;font-weight:900;padding:0 26px;border-radius:10px;cursor:pointer;text-transform:uppercase}
+.socials{display:flex;flex-wrap:wrap;gap:9px;margin:18px 0 6px;align-items:center}
+.socials small{text-transform:uppercase;letter-spacing:.12em;color:#b9b2a2;font-weight:800}
+.pill{border:1px solid #ffffff44;border-radius:999px;padding:9px 15px;text-decoration:none;font-weight:800;font-size:14px}
+.pill.tg{background:#ff7a1a;border-color:#ff7a1a;color:#141414;font-size:16px;padding:12px 22px}
+h2{font-style:italic;text-transform:uppercase;font-size:clamp(24px,4vw,36px);margin:36px 0 4px}
+h2 i{color:#ff7a1a;font-style:italic}.sub{color:#b9b2a2;margin:0 0 14px}
+.chips{display:flex;gap:8px;overflow-x:auto;padding:6px 2px 12px;scrollbar-width:thin}
+.chips button{flex:0 0 auto;border:1px solid #ffffff44;background:transparent;color:#f3ead8;border-radius:999px;padding:9px 16px;font-weight:800;cursor:pointer;text-transform:uppercase;font-size:13px}
+.chips button[aria-pressed=true]{background:#ff7a1a;border-color:#ff7a1a;color:#141414}
+.grid{display:grid;grid-template-columns:repeat(4,1fr);gap:14px}
+.card{background:#f3ead8;color:#141414;border-radius:8px;overflow:hidden;cursor:pointer;display:flex;flex-direction:column;min-height:100%}
+.card img{width:100%;aspect-ratio:1/1.05;object-fit:cover;display:block;background:#ddd}
+.cbody{padding:13px;display:flex;flex-direction:column;gap:6px;flex:1}
+.badge{align-self:flex-start;background:#141414;color:#f3ead8;font-size:10px;font-weight:900;letter-spacing:.1em;text-transform:uppercase;padding:3px 8px;border-radius:4px}
+.card h3{margin:0;font-style:italic;text-transform:uppercase;font-size:17px;line-height:1.1}
+.price{font-size:24px;font-weight:900;margin-top:auto}.price s{font-size:15px;color:#777}.price .off{font-size:13px;color:#ff7a1a}
+.price.check{font-size:17px;color:#b34d00}
+.retailer{font-size:12px;font-weight:800;text-transform:uppercase;color:#666}
+.links-cta{font-size:12px;font-weight:900;text-transform:uppercase;text-decoration:underline}
+.card[hidden]{display:none}.empty{color:#b9b2a2;padding:24px 0}
+.more{display:block;margin:26px auto 0;background:transparent;color:#f3ead8;border:1px solid #ffffff44;border-radius:10px;padding:13px 34px;font-weight:900;text-transform:uppercase;cursor:pointer}
+.band{background:#f3ead8;color:#141414;border-radius:16px;padding:28px;margin:44px 0 10px;text-align:center}
+.band h2{margin:0 0 8px}.band a{display:inline-block;background:#ff7a1a;color:#141414;font-weight:900;text-decoration:none;padding:15px 30px;border-radius:12px;margin-top:10px}
+footer{text-align:center;color:#b9b2a2;font-size:13px;padding:28px 0 6px;line-height:2}
+footer a{color:#b9b2a2}
+.modal{position:fixed;inset:0;background:#000c;display:none;place-items:center;padding:16px;z-index:9}
+.modal.open{display:grid}.panel{background:#f3ead8;color:#141414;border-radius:14px;max-width:640px;width:100%;display:grid;grid-template-columns:1fr 1fr;overflow:hidden;position:relative}
+.panel img{width:100%;height:100%;object-fit:cover;min-height:260px}.pbody{padding:20px}
+.pbody h3{font-style:italic;text-transform:uppercase;margin:0 28px 14px 0}
+.buy{display:block;background:#141414;color:#f3ead8;text-decoration:none;font-weight:900;padding:14px;border-radius:10px;margin:9px 0}
+.buy.tg{background:#ff7a1a;color:#141414}
+.x{position:absolute;top:8px;right:12px;border:0;background:none;font-size:26px;cursor:pointer}
+@media(max-width:820px){.grid{grid-template-columns:repeat(2,1fr)}.panel{grid-template-columns:1fr}.panel img{min-height:200px;max-height:240px}}
+</style></head><body><main class="wrap">
+<header><img src="assets/logo.webp" alt="SmartFindsDailyz"><b>SmartFindsDailyz</b>
+<nav><a class="on" href="/">Home</a><a href="/deals">Today's Deals</a><a href="https://smartfindsdailyz.blogspot.com">Blog</a></nav></header>
+<h1>Useful finds under <span>₹2,000</span> — checked daily</h1>
+<form class="search" onsubmit="return false"><input id="q" type="search" placeholder="Search gadgets, kitchen, toys, fashion…" aria-label="Search finds"><button type="submit">Search</button></form>
+<div class="socials"><small>Join</small>
+<a class="pill tg" href="https://t.me/SmartFindsDailyz">✈️ Join Telegram — today's deals</a>
+<a class="pill" href="https://whatsapp.com/channel/0029VbEMrn10AgWGlv1PgH1f">WhatsApp Channel</a>
+<a class="pill" href="https://youtube.com/@SmartFindsDailyz">YouTube</a>
+<a class="pill" href="https://www.instagram.com/smartfindsdailyz">Instagram</a>
+<a class="pill" href="https://x.com/SmartFindDailyz">𝕏 X</a>
+<a class="pill" href="https://facebook.com/Smartfindsdailyzz">Facebook</a>
+<a class="pill" href="https://in.pinterest.com/spikesiva0704">Pinterest</a></div>
+<h2>Shop the finds <i>////</i></h2><p class="sub">Tap a card for buying links. Prices change — check the store page before buying.</p>
+<div class="chips" id="cats" role="group" aria-label="Category">
+<button data-cat="Fun" aria-pressed="true">Fun</button><button data-cat="Kitchen" aria-pressed="false">Kitchen</button><button data-cat="Home" aria-pressed="false">Home</button><button data-cat="Tech" aria-pressed="false">Tech</button><button data-cat="Toys" aria-pressed="false">Toys</button><button data-cat="Fashion" aria-pressed="false">Fashion</button><button data-cat="Car" aria-pressed="false">Car</button><button data-cat="All" aria-pressed="false">All</button></div>
+<div class="chips" id="prices" role="group" aria-label="Price">
+<button data-price="" aria-pressed="true">Any price</button><button data-price="499" aria-pressed="false">Under ₹499</button><button data-price="999" aria-pressed="false">Under ₹999</button><button data-price="1499" aria-pressed="false">Under ₹1,499</button><button data-price="2000" aria-pressed="false">Under ₹2,000</button></div>
+<section class="grid" id="grid">
+<article class="card" data-cats="Fun Home" data-price="" data-title="magic folding stick" tabindex="0" role="button" aria-label="Buying links for Magic Folding Stick">
+<img src="assets/magic-stick.webp" alt="Magic Folding Stick showing how the cane extends">
+<div class="cbody"><span class="badge">Fun</span><h3>Magic Folding Stick</h3><div class="price check">Check today's price</div>
+<div class="retailer">Amazon</div><span class="links-cta">Buying links →</span></div></article>
+<article class="card" data-cats="Fun Toys" data-price="" data-title="spark bike toy" tabindex="0" role="button" aria-label="Buying links for Spark Bike Toy">
+<img src="assets/spark-bike.webp" alt="Spark Bike Toy">
+<div class="cbody"><span class="badge">Fun</span><h3>Spark Bike Toy</h3><div class="price check">Check today's price</div>
+<div class="retailer">Amazon</div><span class="links-cta">Buying links →</span></div></article>
+<article class="card" data-cats="Fun Toys Tech" data-price="" data-title="magic flying orb" tabindex="0" role="button" aria-label="Buying links for Magic Flying Orb">
+<img src="assets/flying-orb.webp" alt="Magic Flying Orb">
+<div class="cbody"><span class="badge">Fun</span><h3>Magic Flying Orb</h3><div class="price check">Check today's price</div>
+<div class="retailer">Amazon</div><span class="links-cta">Buying links →</span></div></article>
+<article class="card" data-cats="Fun Toys Tech" data-price="" data-title="keyboard fidget toy" tabindex="0" role="button" aria-label="Buying links for Keyboard Fidget Toy">
+<img src="assets/keyboard-fidget.webp" alt="Keyboard Fidget Toy">
+<div class="cbody"><span class="badge">Fun</span><h3>Keyboard Fidget Toy</h3><div class="price check">Check today's price</div>
+<div class="retailer">Amazon</div><span class="links-cta">Buying links →</span></div></article>
+<article class="card" data-cats="Fun Toys" data-price="" data-title="dumpling squishy toy" tabindex="0" role="button" aria-label="Buying links for Dumpling Squishy Toy">
+<img loading="lazy" src="assets/dumpling-squishy.webp" alt="Dumpling Squishy Toy">
+<div class="cbody"><span class="badge">Fun</span><h3>Dumpling Squishy Toy</h3><div class="price check">Check today's price</div>
+<div class="retailer">Amazon</div><span class="links-cta">Buying links →</span></div></article>
+<article class="card" data-cats="Fun Toys" data-price="" data-title="chain spinner toy" tabindex="0" role="button" aria-label="Buying links for Chain Spinner Toy">
+<img loading="lazy" src="assets/chain-spinner.webp" alt="Chain Spinner Toy">
+<div class="cbody"><span class="badge">Fun</span><h3>Chain Spinner Toy</h3><div class="price check">Check today's price</div>
+<div class="retailer">Amazon</div><span class="links-cta">Buying links →</span></div></article>
+<article class="card" data-cats="Kitchen" data-price="" data-title="vegetable chopper" tabindex="0" role="button" aria-label="Buying links for Vegetable Chopper">
+<img loading="lazy" src="assets/chopper.webp" alt="Chopper">
+<div class="cbody"><span class="badge">Kitchen</span><h3>Vegetable Chopper</h3><div class="price check">Check today's price</div>
+<div class="retailer">Amazon</div><span class="links-cta">Buying links →</span></div></article>
+<article class="card" data-cats="Home Tech" data-price="" data-title="motion sensor light" tabindex="0" role="button" aria-label="Buying links for Motion Sensor Light">
+<img loading="lazy" src="assets/light.webp" alt="Motion light">
+<div class="cbody"><span class="badge">Home</span><h3>Motion Sensor Light</h3><div class="price check">Check today's price</div>
+<div class="retailer">Amazon</div><span class="links-cta">Buying links →</span></div></article>
+<article class="card" data-cats="Home" data-price="" data-title="spin scrubber" tabindex="0" role="button" aria-label="Buying links for Spin Scrubber">
+<img loading="lazy" src="assets/scrubber.webp" alt="Scrubber">
+<div class="cbody"><span class="badge">Home</span><h3>Spin Scrubber</h3><div class="price check">Check today's price</div>
+<div class="retailer">Amazon · Flipkart</div><span class="links-cta">Buying links →</span></div></article>
+<article class="card" data-cats="Car Tech Home" data-price="" data-title="car vacuum" tabindex="0" role="button" aria-label="Buying links for Car Vacuum">
+<img loading="lazy" src="assets/vacuum.webp" alt="Car vacuum">
+<div class="cbody"><span class="badge">Car</span><h3>Car Vacuum</h3><div class="price check">Check today's price</div>
+<div class="retailer">Amazon · Flipkart</div><span class="links-cta">Buying links →</span></div></article>
+<article class="card" data-cats="Fashion" data-price="999" data-title="roadster sneakers" tabindex="0" role="button" aria-label="Buying links for Roadster Sneakers">
+<img loading="lazy" src="assets/sneaker.webp" alt="Sneaker illustration">
+<div class="cbody"><span class="badge">Fashion</span><h3>Roadster Sneakers</h3><div class="price">₹999 <s>₹3,499</s> <span class="off">71% OFF</span></div>
+<div class="retailer">Myntra</div><span class="links-cta">Buying links →</span></div></article>
+<article class="card" data-cats="Home Tech" data-price="" data-title="dyazo foldable laptop stand" tabindex="0" role="button" aria-label="Buying links for Dyazo Foldable Laptop Stand">
+<img loading="lazy" src="assets/laptop-stand.webp" alt="Dyazo Foldable Laptop Stand">
+<div class="cbody"><span class="badge">Home</span><h3>Dyazo Foldable Laptop Stand</h3><div class="price check">Check today's price</div>
+<div class="retailer">Amazon</div><span class="links-cta">Buying links →</span></div></article>
+<article class="card" data-cats="Home" data-price="" data-title="glun luggage scale" tabindex="0" role="button" aria-label="Buying links for GLUN Luggage Scale">
+<img loading="lazy" src="assets/luggage-scale.webp" alt="GLUN Luggage Scale">
+<div class="cbody"><span class="badge">Home</span><h3>GLUN Luggage Scale</h3><div class="price check">Check today's price</div>
+<div class="retailer">Amazon</div><span class="links-cta">Buying links →</span></div></article>
+<article class="card" data-cats="Home" data-price="" data-title="happi planet magic eraser" tabindex="0" role="button" aria-label="Buying links for Happi Planet Magic Eraser">
+<img loading="lazy" src="assets/magic-eraser.webp" alt="Happi Planet Magic Eraser">
+<div class="cbody"><span class="badge">Home</span><h3>Happi Planet Magic Eraser</h3><div class="price check">Check today's price</div>
+<div class="retailer">Amazon</div><span class="links-cta">Buying links →</span></div></article>
+<article class="card" data-cats="Home Fun" data-price="" data-title="panda night light" tabindex="0" role="button" aria-label="Buying links for Panda Night Light">
+<img loading="lazy" src="assets/panda-light.webp" alt="Panda Night Light">
+<div class="cbody"><span class="badge">Home</span><h3>Panda Night Light</h3><div class="price check">Check today's price</div>
+<div class="retailer">Amazon</div><span class="links-cta">Buying links →</span></div></article>
+<article class="card" data-cats="Home Tech" data-price="" data-title="portronics 8-in-1 cable kit" tabindex="0" role="button" aria-label="Buying links for Portronics 8-in-1 Cable Kit">
+<img loading="lazy" src="assets/cable-kit.webp" alt="Portronics 8-in-1 Cable Kit">
+<div class="cbody"><span class="badge">Home</span><h3>Portronics 8-in-1 Cable Kit</h3><div class="price check">Check today's price</div>
+<div class="retailer">Amazon</div><span class="links-cta">Buying links →</span></div></article>
+<article class="card" data-cats="Home Tech Fun" data-price="" data-title="galaxy projector" tabindex="0" role="button" aria-label="Buying links for Galaxy Projector">
+<img loading="lazy" src="assets/galaxy-projector.webp" alt="Galaxy Projector">
+<div class="cbody"><span class="badge">Home</span><h3>Galaxy Projector</h3><div class="price check">Check today's price</div>
+<div class="retailer">Amazon</div><span class="links-cta">Buying links →</span></div></article>
 </section>
-<section id="shop" class="hidden"><div class="filters" role="group" aria-label="Product category"><button data-filter="Fun" aria-pressed="true">Fun</button><button data-filter="Kitchen" aria-pressed="false">Kitchen</button><button data-filter="Home" aria-pressed="false">Home</button><button data-filter="Car" aria-pressed="false">Car</button><button data-filter="Fashion" aria-pressed="false">Fashion</button><button data-filter="All" aria-pressed="false">All</button></div><p class="notice">Paid links</p><div class="grid"><article class="card" data-cat="Fun"><img src="assets/magic-stick.webp" style="object-fit:contain;background:#080808" alt="Magic Folding Stick showing how the cane extends"><div><h3>Magic Folding Stick</h3><a target="_blank" rel="noopener nofollow sponsored" class="buy" href="https://link.amazon/B0bRy80Sx">Amazon ↗</a></div></article>
-<article class="card" data-cat="Fun"><img loading="lazy" src="assets/spark-bike.webp" alt="Spark Bike Toy"><div><h3>Spark Bike Toy</h3><a target="_blank" rel="noopener nofollow sponsored" class="buy" href="https://www.amazon.in/dp/B0GY5GJ2CQ?tag=smartfind0f00-21">Amazon ↗</a></div></article>
-<article class="card" data-cat="Fun"><img loading="lazy" src="assets/flying-orb.webp" alt="Magic Flying Orb"><div><h3>Magic Flying Orb</h3><a target="_blank" rel="noopener nofollow sponsored" class="buy" href="https://www.amazon.in/dp/B0H83DWM6K?tag=smartfind0f00-21">Amazon ↗</a></div></article>
-<article class="card" data-cat="Fun"><img loading="lazy" src="assets/keyboard-fidget.webp" alt="Keyboard Fidget Toy"><div><h3>Keyboard Fidget Toy</h3><a target="_blank" rel="noopener nofollow sponsored" class="buy" href="https://www.amazon.in/dp/B0GPK897P3?tag=smartfind0f00-21">Amazon ↗</a></div></article>
-<article class="card" data-cat="Fun"><img loading="lazy" src="assets/dumpling-squishy.webp" alt="Dumpling Squishy Toy"><div><h3>Dumpling Squishy Toy</h3><a target="_blank" rel="noopener nofollow sponsored" class="buy" href="https://www.amazon.in/dp/B0H9M3Q7KQ?tag=smartfind0f00-21">Amazon ↗</a></div></article>
-<article class="card" data-cat="Fun"><img loading="lazy" src="assets/chain-spinner.webp" alt="Chain Spinner Toy"><div><h3>Chain Spinner Toy</h3><a target="_blank" rel="noopener nofollow sponsored" class="buy" href="https://www.amazon.in/dp/B0HM6LFDCF?tag=smartfind0f00-21">Amazon ↗</a></div></article>
-<article class="card" hidden data-cat="Kitchen"><img loading="lazy" src="assets/chopper.webp" alt="Chopper"><div><h3>Vegetable Chopper</h3><a target="_blank" rel="noopener nofollow sponsored" class="buy" href="https://link.amazon/B0je9PND2">Amazon ↗</a></div></article>
-<article class="card" hidden data-cat="Home"><img loading="lazy" src="assets/light.webp" alt="Motion light"><div><h3>Motion Sensor Light</h3><a target="_blank" rel="noopener nofollow sponsored" class="buy" href="https://link.amazon/A05epLiVF">Amazon ↗</a></div></article>
-<article class="card" hidden data-cat="Home"><img loading="lazy" src="assets/scrubber.webp" alt="Scrubber"><div><h3>Spin Scrubber</h3><a target="_blank" rel="noopener nofollow sponsored" class="buy" href="https://link.amazon/B07j27TIF">Amazon ↗</a><a target="_blank" rel="noopener nofollow sponsored" class="buy flip" href="https://fktr.in/KJj5xdS">Flipkart ↗</a></div></article>
-<article class="card" hidden data-cat="Car"><img loading="lazy" src="assets/vacuum.webp" alt="Car vacuum"><div><h3>Car Vacuum</h3><a target="_blank" rel="noopener nofollow sponsored" class="buy" href="https://link.amazon/B0gLQ7jKp">Amazon ↗</a><a target="_blank" rel="noopener nofollow sponsored" class="buy flip" href="https://fktr.in/qeqD23i">Flipkart alternative ↗</a></div></article>
-<article class="card" hidden data-cat="Fashion"><img src="assets/sneaker.webp" alt="Sneaker illustration"><div><h3>Roadster Sneakers</h3><small style="color:#586479;margin-bottom:5px">Illustration</small><a target="_blank" rel="noopener nofollow sponsored" class="buy myntra" href="https://myntr.it/d6ak28o">Myntra ↗</a></div></article>
-<article class="card" hidden data-cat="Home"><img loading="lazy" src="assets/laptop-stand.webp" alt="Dyazo Foldable Laptop Stand"><div><h3>Dyazo Foldable Laptop Stand</h3><a target="_blank" rel="noopener nofollow sponsored" class="buy" href="https://link.amazon/B05FS916A">Amazon ↗</a></div></article>
-<article class="card" hidden data-cat="Home"><img loading="lazy" src="assets/luggage-scale.webp" alt="GLUN Luggage Scale"><div><h3>GLUN Luggage Scale</h3><a target="_blank" rel="noopener nofollow sponsored" class="buy" href="https://www.amazon.in/dp/B07PK41FL4?tag=smartfind0f00-21">Amazon ↗</a></div></article>
-<article class="card" hidden data-cat="Home"><img loading="lazy" src="assets/magic-eraser.webp" alt="Happi Planet Magic Eraser"><div><h3>Happi Planet Magic Eraser</h3><a target="_blank" rel="noopener nofollow sponsored" class="buy" href="https://www.amazon.in/dp/B0GPN9R146?tag=smartfind0f00-21">Amazon ↗</a></div></article>
-<article class="card" hidden data-cat="Home"><img loading="lazy" src="assets/panda-light.webp" alt="Panda Night Light"><div><h3>Panda Night Light</h3><a target="_blank" rel="noopener nofollow sponsored" class="buy" href="https://www.amazon.in/dp/B0CQGH5DFF?tag=smartfind0f00-21">Amazon ↗</a></div></article>
-<article class="card" hidden data-cat="Home"><img loading="lazy" src="assets/cable-kit.webp" alt="Portronics 8-in-1 Cable Kit"><div><h3>Portronics 8-in-1 Cable Kit</h3><a target="_blank" rel="noopener nofollow sponsored" class="buy" href="https://www.amazon.in/dp/B0FB9JSJNB?tag=smartfind0f00-21">Amazon ↗</a></div></article>
-<article class="card" hidden data-cat="Home"><img loading="lazy" src="assets/galaxy-projector.webp" alt="Galaxy Projector"><div><h3>Galaxy Projector</h3><a target="_blank" rel="noopener nofollow sponsored" class="buy" href="https://www.amazon.in/dp/B0CKBW8L3M?tag=smartfind0f00-21">Amazon ↗</a></div></article></div><footer>Affiliate link — I earn from qualifying purchases.</footer></section>
+<p class="empty" id="empty" hidden>No finds match — try another search or category. Today's full list is on Telegram.</p>
+<button class="more" id="more" hidden>Load more</button>
+<section class="band"><h2>Today's 20 deals, first on Telegram</h2>
+<p>Photos, prices and buy buttons every morning. Nothing above ₹2,000.</p>
+<a href="https://t.me/SmartFindsDailyz">Get alerts on Telegram →</a></section>
+<footer>Affiliate link — I earn from qualifying purchases.<br>
+<a href="/deals">Today's deals</a> · <a href="https://t.me/SmartFindsDailyz">Telegram</a> · <a href="https://smartfindsdailyz.blogspot.com">Blog</a><br>
+SmartFindsDailyz · Updated 2 Jan 2027</footer>
 </main>
-<script>function applyFilter(cat){document.querySelectorAll('.filters button').forEach(b=>b.setAttribute('aria-pressed',String(b.dataset.filter===cat)));document.querySelectorAll('#shop .card').forEach(el=>el.hidden=cat!=='All'&&cat!==el.dataset.cat)}
-document.querySelectorAll('.filters button').forEach(btn=>btn.onclick=()=>applyFilter(btn.dataset.filter));
-applyFilter('Fun');
-function show(x){document.body.classList.toggle('shopping',x==='shop');links.classList.toggle('hidden',x!='links');shop.classList.toggle('hidden',x!='shop');tLinks.classList.toggle('active',x=='links');tShop.classList.toggle('active',x=='shop');if(x==='shop')applyFilter('Fun');scrollTo({top:0,behavior:'smooth'})}</script>
-</body></html>
+<div class="modal" id="modal" role="dialog" aria-modal="true"><div class="panel">
+<button class="x" id="close" aria-label="Close">×</button><img id="mimg" alt="">
+<div class="pbody"><h3 id="mtitle"></h3><div id="mlinks"></div>
+<a class="buy tg" href="https://t.me/SmartFindsDailyz">Get alerts on Telegram →</a></div></div></div>
+<script>
+const PRODUCTS=[{"title": "Magic Folding Stick", "img": "assets/magic-stick.webp", "links": [{"href": "https://link.amazon/B0bRy80Sx", "label": "Amazon"}]}, {"title": "Spark Bike Toy", "img": "assets/spark-bike.webp", "links": [{"href": "https://www.amazon.in/dp/B0GY5GJ2CQ?tag=smartfind0f00-21", "label": "Amazon"}]}, {"title": "Magic Flying Orb", "img": "assets/flying-orb.webp", "links": [{"href": "https://www.amazon.in/dp/B0H83DWM6K?tag=smartfind0f00-21", "label": "Amazon"}]}, {"title": "Keyboard Fidget Toy", "img": "assets/keyboard-fidget.webp", "links": [{"href": "https://www.amazon.in/dp/B0GPK897P3?tag=smartfind0f00-21", "label": "Amazon"}]}, {"title": "Dumpling Squishy Toy", "img": "assets/dumpling-squishy.webp", "links": [{"href": "https://www.amazon.in/dp/B0H9M3Q7KQ?tag=smartfind0f00-21", "label": "Amazon"}]}, {"title": "Chain Spinner Toy", "img": "assets/chain-spinner.webp", "links": [{"href": "https://www.amazon.in/dp/B0HM6LFDCF?tag=smartfind0f00-21", "label": "Amazon"}]}, {"title": "Vegetable Chopper", "img": "assets/chopper.webp", "links": [{"href": "https://link.amazon/B0je9PND2", "label": "Amazon"}]}, {"title": "Motion Sensor Light", "img": "assets/light.webp", "links": [{"href": "https://link.amazon/A05epLiVF", "label": "Amazon"}]}, {"title": "Spin Scrubber", "img": "assets/scrubber.webp", "links": [{"href": "https://link.amazon/B07j27TIF", "label": "Amazon"}, {"href": "https://fktr.in/KJj5xdS", "label": "Flipkart"}]}, {"title": "Car Vacuum", "img": "assets/vacuum.webp", "links": [{"href": "https://link.amazon/B0gLQ7jKp", "label": "Amazon"}, {"href": "https://fktr.in/qeqD23i", "label": "Flipkart"}]}, {"title": "Roadster Sneakers", "img": "assets/sneaker.webp", "links": [{"href": "https://myntr.it/d6ak28o", "label": "Myntra"}]}, {"title": "Dyazo Foldable Laptop Stand", "img": "assets/laptop-stand.webp", "links": [{"href": "https://link.amazon/B05FS916A", "label": "Amazon"}]}, {"title": "GLUN Luggage Scale", "img": "assets/luggage-scale.webp", "links": [{"href": "https://www.amazon.in/dp/B07PK41FL4?tag=smartfind0f00-21", "label": "Amazon"}]}, {"title": "Happi Planet Magic Eraser", "img": "assets/magic-eraser.webp", "links": [{"href": "https://www.amazon.in/dp/B0GPN9R146?tag=smartfind0f00-21", "label": "Amazon"}]}, {"title": "Panda Night Light", "img": "assets/panda-light.webp", "links": [{"href": "https://www.amazon.in/dp/B0CQGH5DFF?tag=smartfind0f00-21", "label": "Amazon"}]}, {"title": "Portronics 8-in-1 Cable Kit", "img": "assets/cable-kit.webp", "links": [{"href": "https://www.amazon.in/dp/B0FB9JSJNB?tag=smartfind0f00-21", "label": "Amazon"}]}, {"title": "Galaxy Projector", "img": "assets/galaxy-projector.webp", "links": [{"href": "https://www.amazon.in/dp/B0CKBW8L3M?tag=smartfind0f00-21", "label": "Amazon"}]}];
+let cat='Fun',maxPrice='',shown=12;
+const cards=[...document.querySelectorAll('.card')];
+function apply(){
+ const q=document.getElementById('q').value.trim().toLowerCase();let n=0;
+ cards.forEach(c=>{
+  const okCat=cat==='All'||c.dataset.cats.split(' ').includes(cat);
+  const okQ=!q||c.dataset.title.includes(q);
+  const okP=!maxPrice||(c.dataset.price&&+c.dataset.price<=+maxPrice);
+  const show=okCat&&okQ&&okP;c.hidden=!show||n>=shown;if(show)n++;
+ });
+ document.getElementById('empty').hidden=n>0;
+ document.getElementById('more').hidden=n<=shown;
+}
+document.querySelectorAll('#cats button').forEach(b=>b.onclick=()=>{cat=b.dataset.cat;shown=12;
+ document.querySelectorAll('#cats button').forEach(x=>x.setAttribute('aria-pressed',String(x===b)));apply();});
+document.querySelectorAll('#prices button').forEach(b=>b.onclick=()=>{maxPrice=b.dataset.price;shown=12;
+ document.querySelectorAll('#prices button').forEach(x=>x.setAttribute('aria-pressed',String(x===b)));apply();});
+document.getElementById('q').addEventListener('input',()=>{shown=12;apply();});
+document.getElementById('more').onclick=()=>{shown+=12;apply();};
+const modal=document.getElementById('modal');
+cards.forEach((c,i)=>{const open=()=>{const p=PRODUCTS[i];
+ document.getElementById('mimg').src=p.img;document.getElementById('mimg').alt=p.title;
+ document.getElementById('mtitle').textContent=p.title;
+ document.getElementById('mlinks').innerHTML=p.links.map(l=>
+  `<a class="buy" target="_blank" rel="noopener nofollow sponsored" href="${l.href}">Buy on ${l.label} ↗</a>`).join('');
+ modal.classList.add('open');};
+ c.addEventListener('click',open);
+ c.addEventListener('keydown',e=>{if(e.key==='Enter'||e.key===' '){e.preventDefault();open();}});});
+document.getElementById('close').onclick=()=>modal.classList.remove('open');
+modal.addEventListener('click',e=>{if(e.target===modal)modal.classList.remove('open');});
+apply();
+</script></body></html>
