@@ -156,7 +156,7 @@ const cards=[...document.querySelectorAll('.card')];
 function apply(){
  const q=document.getElementById('q').value.trim().toLowerCase();let n=0;
  cards.forEach(c=>{
-  const okCat=cat==='All'||c.dataset.cats.split(' ').includes(cat);
+  const okCat=!!q||cat==='All'||c.dataset.cats.split(' ').includes(cat);
   const okQ=!q||c.dataset.title.includes(q);
   const okP=!maxPrice||(c.dataset.price&&+c.dataset.price<=+maxPrice);
   const show=okCat&&okQ&&okP;c.hidden=!show||n>=shown;if(show)n++;
